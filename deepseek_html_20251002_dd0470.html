@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trò Chơi Đoán Số</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎮 TRÒ CHƠI ĐOÁN SỐ 🎮</h1>
+            <p class="subtitle">Đoán 3 số bí mật từ 0-9 (không trùng nhau)</p>
+        </header>
+
+        <div class="game-info">
+            <div class="info-box">
+                <span id="attempts">Lượt: 0/10</span>
+                <span id="timer">Thời gian: 0s</span>
+            </div>
+        </div>
+
+        <div class="input-section">
+            <div class="number-inputs">
+                <input type="number" min="0" max="9" class="number-input" id="num1" maxlength="1">
+                <input type="number" min="0" max="9" class="number-input" id="num2" maxlength="1">
+                <input type="number" min="0" max="9" class="number-input" id="num3" maxlength="1">
+            </div>
+            <button id="guess-btn" class="guess-button">ĐOÁN</button>
+            <button id="reset-btn" class="reset-button">CHƠI LẠI</button>
+        </div>
+
+        <div class="results-section">
+            <h3>KẾT QUẢ:</h3>
+            <div id="results" class="results-container"></div>
+        </div>
+
+        <div class="instructions">
+            <h3>📋 Hướng dẫn:</h3>
+            <ul>
+                <li>Máy đã tạo 3 số từ 0-9 (không trùng nhau)</li>
+                <li>Bạn có 10 lượt để đoán đúng cả 3 số</li>
+                <li>✅ Số đúng vị trí: Số đúng và ở đúng vị trí</li>
+                <li>🔄 Số đúng sai vị trí: Số đúng nhưng ở sai vị trí</li>
+            </ul>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

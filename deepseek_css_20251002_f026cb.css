@@ -1,0 +1,216 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container {
+    max-width: 600px;
+    margin: 0 auto;
+    background: white;
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+h1 {
+    color: #333;
+    font-size: 2.5em;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #666;
+    font-size: 1.1em;
+}
+
+.game-info {
+    margin-bottom: 20px;
+}
+
+.info-box {
+    display: flex;
+    justify-content: space-between;
+    background: #f8f9fa;
+    padding: 15px;
+    border-radius: 10px;
+    font-weight: bold;
+    color: #333;
+}
+
+.input-section {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.number-inputs {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.number-input {
+    width: 80px;
+    height: 80px;
+    font-size: 2em;
+    text-align: center;
+    border: 3px solid #ddd;
+    border-radius: 10px;
+    outline: none;
+    transition: all 0.3s;
+}
+
+.number-input:focus {
+    border-color: #667eea;
+    box-shadow: 0 0 10px rgba(102, 126, 234, 0.3);
+}
+
+.guess-button, .reset-button {
+    padding: 15px 30px;
+    font-size: 1.2em;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s;
+    margin: 0 10px;
+}
+
+.guess-button {
+    background: #4CAF50;
+    color: white;
+}
+
+.guess-button:hover {
+    background: #45a049;
+    transform: translateY(-2px);
+}
+
+.reset-button {
+    background: #ff6b6b;
+    color: white;
+}
+
+.reset-button:hover {
+    background: #ff5252;
+    transform: translateY(-2px);
+}
+
+.results-section {
+    margin-bottom: 30px;
+}
+
+.results-section h3 {
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.results-container {
+    max-height: 300px;
+    overflow-y: auto;
+    border: 2px solid #eee;
+    border-radius: 10px;
+    padding: 15px;
+}
+
+.guess-item {
+    background: #f8f9fa;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    border-left: 5px solid #667eea;
+}
+
+.guess-numbers {
+    font-size: 1.2em;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.guess-result {
+    color: #666;
+}
+
+.correct {
+    color: #4CAF50;
+    font-weight: bold;
+}
+
+.wrong-position {
+    color: #FF9800;
+    font-weight: bold;
+}
+
+.instructions {
+    background: #e3f2fd;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.instructions h3 {
+    margin-bottom: 10px;
+    color: #1976d2;
+}
+
+.instructions ul {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+.instructions li {
+    padding: 5px 0;
+    color: #555;
+}
+
+/* Hiệu ứng chiến thắng */
+.win-message {
+    background: #4CAF50;
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    font-size: 1.5em;
+    font-weight: bold;
+    animation: pulse 1s infinite;
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+    100% { transform: scale(1); }
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .container {
+        padding: 20px;
+        margin: 10px;
+    }
+    
+    h1 {
+        font-size: 2em;
+    }
+    
+    .number-input {
+        width: 60px;
+        height: 60px;
+        font-size: 1.5em;
+    }
+    
+    .guess-button, .reset-button {
+        padding: 12px 20px;
+        font-size: 1em;
+    }
+}
